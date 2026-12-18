@@ -26,6 +26,7 @@ Please feel free to contact me by [email](mailto:baoerdemt366@gmail.com) if you 
 
 ## 🔥 News {#news}
 
+- *2026.12*: &nbsp;🎉 NFTR is accepted to ICLR 2027!
 - *2026.09*: &nbsp;🎉 HyperSkill is accepted to NeurIPS 2026!
 - *2026.07*: &nbsp;🎉 Thrilled to have exhibited at WAIC 2026 in Shanghai!
 - *2025.11*: &nbsp;🎉 WaveComm is accepted to ICRA 2026!
