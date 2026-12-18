@@ -30,7 +30,7 @@
         <div style="font-size: 12px;">
           {% if post.project_page %}<a href="{{ post.project_page }}" target="_blank" rel="noopener">Project Page</a>{% endif %}
           {% if post.project_page and post.paperurl %} / {% endif %}{% if post.paperurl %}<a href="{{ post.paperurl }}" target="_blank" rel="noopener">Paper</a>{% endif %}
-          {% if post.arxiv %}{% if post.project_page or post.paperurl %} / {% endif %}<a href="{{ post.arxiv }}" target="_blank" rel="noopener">arXiv</a>{% endif %}
+          {% if post.arxiv %}{% if post.project_page or post.paperurl %} / {% endif %}<a href="{{ post.arxiv }}" target="_blank" rel="noopener">arXiv</a>{% elsif post.show_arxiv_placeholder and post.paperurl %} / <span class="publication-link-disabled" aria-disabled="true">arXiv</span>{% endif %}
           {% if post.code %}{% if post.project_page or post.paperurl or post.arxiv %} / {% endif %}<a href="{{ post.code }}" target="_blank" rel="noopener">Code</a>{% endif %}
         </div>
         {% endif %}
