@@ -7,7 +7,7 @@ order: 4
 date: 2026-05-01
 highlight: true
 venue: 'ICRA 2026'
-paperurl: 'https://arxiv.org/abs/2603.13365'
+paperurl: 'https://ieeexplore.ieee.org/document/11696382'
 arxiv: 'https://arxiv.org/abs/2603.13365'
 code: 'https://github.com/erdemtbao/WaveComm'
 authors: '<b><u>Erdemt Bao<sup>*†</sup></u></b>, Jin Yang<sup>*‡</sup>'
@@ -18,6 +18,6 @@ citation: 'Erdemt Bao*, Jin Yang*. &quot;WaveComm: Lightweight Communication for
 ---
 <b><u>Erdemt Bao<sup>*†</sup></u></b>, Jin Yang<sup>*‡</sup>
 
-[Paper](https://arxiv.org/abs/2603.13365) / [arXiv](https://arxiv.org/abs/2603.13365) / [Code](https://github.com/erdemtbao/WaveComm)
+[Paper](https://ieeexplore.ieee.org/document/11696382) / [arXiv](https://arxiv.org/abs/2603.13365) / [Code](https://github.com/erdemtbao/WaveComm)
 
 *Equal contribution. † Corresponding author. ‡ Project Leader.*
