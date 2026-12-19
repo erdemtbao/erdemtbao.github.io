@@ -43,24 +43,9 @@ Please feel free to contact me by [email](mailto:baoerdemt366@gmail.com) if you 
 
 ## Challenge Awards {#challenge-awards}
 
-<table class="tb-challenge" style="border-spacing: 2px; width: 100%;">
-<tr><td style="width: 210px;"><img src="/files/award/2025-Digital_Dynamics_REAL.png" width="150" alt="CVPR 2025 RoboTwin Real-World Track First Prize" style="box-shadow: 4px 4px 8px #888; margin-left: 30px;"></td>
-<td style="font-size: 15px;"><b style="color: #054095;">CVPR 2025 RoboTwin Dual-Arm Collaboration Challenge: Real-World Track</b>
-<p><i style="font-size: 12px; color: red;"><b>First Prize</b></i> 🥇</p>
-<div style="font-size: small">Team: Digital Dynamos</div></td></tr>
-</table>
-<table class="tb-challenge" style="border-spacing: 2px; width: 100%;">
-<tr><td style="width: 210px;"><img src="/files/award/2025-Digital_Dynamics_SIM.png" width="150" alt="CVPR 2025 RoboTwin Simulation Round 1 Second Prize" style="box-shadow: 4px 4px 8px #888; margin-left: 30px;"></td>
-<td style="font-size: 15px;"><b style="color: #054095;">CVPR 2025 RoboTwin Dual-Arm Collaboration Challenge: Simulation Round 1</b>
-<p><i style="font-size: 12px; color: red;"><b>Second Prize</b></i> 🥈</p>
-<div style="font-size: small">Team: Digital Dynamos</div></td></tr>
-</table>
-<table class="tb-challenge" style="border-spacing: 2px; width: 100%;">
-<tr><td style="width: 210px;"><img src="/files/award/2023-MCMICM.png" width="150" alt="2023 COMAP MCM Meritorious Winner" style="box-shadow: 4px 4px 8px #888; margin-left: 30px;"></td>
-<td style="font-size: 15px;"><b style="color: #054095;">2023 COMAP Mathematical Contest in Modeling (MCM)</b>
-<p><i style="font-size: 12px; color: red;"><b>Meritorious Winner</b></i></p>
-<div style="font-size: small">Team: WHUT</div></td></tr>
-</table>
+<div style="margin-bottom: 6px;">· <b>First Prize</b>, CVPR RoboTwin Dual-Arm Collaboration Challenge: Real-World Track, 2025.</div>
+<div style="margin-bottom: 6px;">· <b>Second Prize</b>, CVPR RoboTwin Dual-Arm Collaboration Challenge: Simulation Round 1, 2025.</div>
+<div style="margin-bottom: 6px;">· <b>Meritorious Winner</b>, COMAP Mathematical Contest in Modeling (MCM), 2023.</div>
 <div style="margin-bottom: 6px;">· <b>Bronze Medal</b>, Kaggle Challenge, UM - Game-Playing Strength of MCTS Variants, 2024.</div>
 <div style="margin-bottom: 6px;">· <b>National 1st Prize</b>, The 16th National University Student Social Practice and Science Contest on Energy Saving & Emission Reduction, 2023.</div>
 <div>· <b>National Grand Prize (3rd Place Overall)</b>, The 16th "Siemens Cup" China Intelligent Manufacturing Challenge (CIMC), 2022.</div>
